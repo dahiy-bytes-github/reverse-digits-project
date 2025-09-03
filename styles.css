@@ -1,0 +1,39 @@
+h1 {
+    color: #fcfefe;       
+    font-family: Arial, sans-serif; 
+    text-align: justify;
+    margin-bottom: 20px;
+    background: #476268;
+    border: 2px solid #476268;
+    border-radius: 4px;
+}
+
+#userNumber {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border: 2px solid #476268;
+  border-radius: 4px;
+}
+input[type=number]:focus {
+  border: 3px solid#fcfefe;
+}
+
+#reverseBtn{
+  background-color: #4ef037;
+  border: 2px solid #476268;
+  border-radius: 4px;
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  margin: 8px 0;
+  cursor: pointer;
+  width: 100%;
+}
+
+#output{
+        
+    font-family: Arial, sans-serif; 
+    text-align: justify;
+}
